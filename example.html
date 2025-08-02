@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" type="text/css" href="pubStyle.css">
+</head>
+<body>
+		<p id="resultsCount" style="margin:0; text-align: center;"></p>
+
+	<div id="results">
+		<p>❕ Effectuez une recherche afin de pouvoir afficher des résultats !</p><br>
+	</div>
+
+	<div class="personalizedSearch" id="personalizedSearchBlock" style="text-align: center; border: solid 1px rgb(182, 180, 180)">
+		<h2>Recherche personnalisée</h2>
+		<p>Nom de famille :</p>
+		<input type="text" id="inputLastName">
+		<p>Prénom :</p>
+		<input type="text" id="inputFirstName"><br><br>
+		<button onclick="startPersonalizedSearch()" class="searchButton">Rechercher</button><br><br><br>
+	</div>
+
+	<script type="text/javascript" src="app.js"></script>
+</body>
+</html>
